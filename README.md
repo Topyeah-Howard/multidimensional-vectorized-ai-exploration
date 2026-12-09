@@ -48,7 +48,7 @@ The sequel's engineering programme is specified in `docs/`, in five documents, e
 - **Technical Framework — Anchored Constructive Intelligence** — the system architecture. Eleven design principles, the ADC layer, the intelligent acquisition scheduler, spatiotemporal signals as conditional response functions over five response classes, identity criteria separated from shape, three-level resolution, and an interface-level constraint on truth: a verdict qualifies only if it carries a granularity declaration, a gap list, and the observation that would refute it.
 - **Phase 1 — Spatiotemporal Training Engineering Specification** — the first stage in executable form. Three-objective joint training (space sense / time sense / object identity), the stage's declared capability boundary, class space and representation dictionary, three-axis extraction and slice alignment, the acquisition design (scenes, protocols, sample axes), and the S/M tier split — natural observation as the default, instrumented loading as an extension.
 - **Phase 1 — Three-Objective Joint Training Algorithm Design** — the algorithm layer. Encoder and backbone, the three heads and their losses, the θ bottleneck that makes extrapolation testable instead of decorative, and eight algorithms (A-1 to A-8, with A-5′ as the event-form variant of regime assignment) — solvability pre-check, three-axis pairing, slice fitting and alignment, consistency merging, regime assignment, analogical transfer, vertical construction, anchor binding — each with explicit failure codes and acceptance tests.
-- **Literature Positioning — Related Work and Optimization** — where the programme actually sits. Object-centric representation, physical parameter estimation, neuro-symbolic grounding, world models, and federated consensus: what others have already built, which layers are no longer open, and the three slots that remain genuinely empty. Includes the papers that must be answered directly rather than circumvented.
+- **Literature Positioning — Related Work and Optimization** — where the programme actually sits. Object-centric representation, physical parameter estimation, neuro-symbolic grounding, world models, and federated consensus: what others have already built, and which layers are no longer open. Includes a layer-by-layer occupancy check of the seven-stage pipeline, the three slots that remain genuinely empty, and the work that must be answered directly rather than circumvented — AP-SysID (physical ambiguity), Federated Verdict Fusion (reliability over votes), and NS-CL (concept triples grounded by cosine similarity).
 
 A translation glossary accompanies them, fixing one English form per technical term so that the same concept is never rendered two ways across documents.
 
@@ -79,8 +79,8 @@ docs/
   第一阶段_三目标联合训练算法设计_v1.0.md
   Phase 1 — Three-Objective Joint Training Algorithm Design v1.0.md
       Encoder, heads, losses, the θ bottleneck, eight algorithms, acceptance tests.
-  文献定位_相关工作对照与方案优化_v1.0.md
-  Literature Positioning — Related Work and Optimization v1.0.md
+  文献定位_相关工作对照与方案优化_v1.1.md
+  Literature Positioning — Related Work and Optimization v1.1.md
       Comparison with existing lines of work, and the three remaining gaps.
   Translation Glossary — EN Terminology.md
       Fixed English rendering for every technical term, across all documents.

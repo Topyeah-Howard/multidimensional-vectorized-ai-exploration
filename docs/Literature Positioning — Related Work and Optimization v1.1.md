@@ -1,6 +1,6 @@
 # Literature Positioning: Related-Work Comparison and Solution Optimization
 
-**Version**: v1.0
+**Version**: v1.1
 **Positioning**: this paper repeats none of the existing conclusions and does one thing only—it assigns the relevant work of 2025–2026 to the two uses of "argument basis" and "design optimization", and honestly marks the boundary of our novelty.
 **Serves**: the Theory Paper, Technical Framework v1.0, Phase-One Specification, Methodology Exploration, and Three-Objective Algorithm Design
 
@@ -219,6 +219,28 @@ And this also means: **if domain binding is done badly, we are a regression rela
 
 **These six items are our own programme's failure surface** and must be written into the risk register at project inception—they are isomorphic to the competitors' defects, only located differently.
 
+### 2.5 Reverse check: by pipeline layer, who is occupying which layer
+
+Section 2.1 is ordered by **line of research** (where each line stops). This section is ordered by **pipeline layer** (whether anyone is in each link of the chain). The two do not repeat each other, and the latter is the stricter test: **a line may stop, a layer may not be empty.** If a layer is already occupied, saying "we propose" is simply an admission that we have not read the work.
+
+| Layer | What this layer has to do | Occupancy | Representative work | How far it got |
+|---|---|---|---|---|
+| **L1 signal → θ** | Estimate conditional response parameters from observation | **Occupied** | AP-SysID (Dec 2026) and the surrounding physical-parameter-estimation / differentiable-simulation lines | Estimates friction and planar centre of mass from interaction history and projects them onto a feasible assembly domain. **But the consumer is manipulation accuracy, not semantics** |
+| **L2 θ → identity** | Judge identity by physical response rather than appearance | **Occupied, and named** | **AP-SysID**: explicitly proposes *physical ambiguity*—identical observations correspond to different hidden physical identities—and ships VIP-Bench (paired visually identical / physically different conditions) | Stops at four mechanical scalars (mass, friction, CoM x/y). **No category, no word, no veto** |
+| **L3 time sense** | Make time a testable training objective | **Partly occupied; no equivalent objective found** | Work encoding physical time into attention and representations; time as "a basic component of visual representation" has been demonstrated | Used for control and retrieval. **This row's judgement needs continuous re-checking** and should not be written as settled |
+| **L4 θ → a word's definition domain** | Turn θ back into "the boundary within which this word holds", computable and falsifiable | **Empty** | Closest is NS-CL's concept triple `c = ⟨parameter, program, neural-nets⟩` | **Grounding is by cosine similarity**—precisely the probabilistic alignment we oppose, not a definition domain |
+| **L5 rule adjudication** | The signal layer holds adjudicating authority; three values; "undecidable" carries a gap list | **Not aligned** | Abstention and uncertainty research already has statistical guarantees (CIC conformal calibration, AU/EU split, geometric calibration) | All of it "tunes confidence", or stops in requirements engineering and the text domain. **The perceptual domain has no external protocol for "undecidable + gap list"** |
+| **L6 group consensus** | No voting; combine by reliability certification; abstention allowed; does not converge to a single model | **Closest** | **Federated Verdict Fusion** (Zenodo 20707586) | Already achieves "withhold when no sensor can vouch", and demonstrates empirically that majority voting certifies a unanimous-but-wrong case as correct. **But it still has to synthesise one answer**, whereas we keep the disagreement and let the domain of applicability grow |
+| **L7 institution** | The language layer holds proposal power only; adjudicating authority sits on the perceptual side | **Absent, and pointed the other way** | Existing neuro-symbolic and CoALA-style architectures | All of them have the symbolic layer adjudicate and the LLM generate. **The direction is exactly reversed—no public work found that gives adjudicating authority to the perceptual side** |
+
+**Only three gaps remain:**
+
+1. **θ → a word's definition domain**: turning physical parameters back into "the boundary within which this word holds"—computable and falsifiable, not proximity in an embedding space
+2. **Adjudicating authority on the signal layer, with a three-valued external protocol**: "undecidable" must be handed out together with **the gap list** and **the boundary distance**, not as a low confidence score
+3. **Group consensus that does not converge to a single model**: laws unchanged, **the domain of applicability grows**; agreement is not a pass, disagreement is not a failure
+
+All three are narrow. And precisely because they are narrow, they are easy for someone to "pick up in passing"—so their premise must be stated first: **admit that the first four layers are occupied, and occupied earlier than by us.**
+
 ---
 
 ## Part III　Design Optimization C: Eight Items That Can Be Absorbed Directly
@@ -298,7 +320,7 @@ Our six layers compared layer by layer with mainstream routes:
 | Rule calculus (condition domain + four gates) | NeSy sequential cascade / LLM+P / production systems | We add "a grounding gate + consequence declaration + control rules that do not recurse" |
 | Language layer (decomposition + slot filling + formulation) | LLM / CoALA / cognitive-architecture+LLM hybrids | We strictly forbid it to adjudicate |
 
-**Concluding sentence**: five of the six layers have mature counterparts; **only the "word → domain binding" segment is close to blank**. This is both the opportunity and where all the risk lies.
+**Concluding sentence**: five of the six layers have mature counterparts, and the blank concentrates in the **"word → domain binding"** segment; there are two further blanks **that are not in the algorithm layer**—who holds adjudicating authority, and whether consensus must converge (see 2.5). The first is the opportunity; the latter two are institutional choices. **All the risk sits on the "word → domain binding" side**, because it requires paired corpora, cross-regime coverage, and human participation in naming.
 
 ---
 
@@ -325,15 +347,31 @@ The 2026 preprint mentioned above agrees closely with us on the diagnosis, the t
 
 **This is not a bad thing**—two independent entry points pointing at the same conclusion is the strongest evidence that the direction is right. But it means: **novelty cannot rest on "the idea"; it can rest only on "depth of implementation + quality of verification".**
 
+**There is a second, different kind of proximity**: AP-SysID does not collide at the institutional layer but at **L2 (physical response as identity criterion)**. It explicitly proposes "same observation, different hidden physical identity" and builds a paired benchmark for exactly that. In other words, **both ends of our programme already have neighbours**—the institutional end has the embodied-anchoring preprint, the parameter end has AP-SysID—**and the middle segment (θ → a word's definition domain) is still empty.** This arrangement works in our favour: it narrows the scope sharply, and raises the value of that segment just as sharply.
+
 ### 5.3 Almost nothing is original at the component level
 
-Rule bases, chunking, impasse, indexing, event streams, abstention, soft logic, conformal calibration, equivariant representations, causal discovery—all have mature work.
+Rule bases, chunking, impasse, indexing, event streams, abstention, soft logic, conformal calibration, equivariant representations, causal discovery, object-centric representation, physical parameter estimation, group verdict fusion—**all have mature work**.
 
-**Only one place comes close to originality**:
+**Only three places come close to originality** (see 2.5):
 
-> Making "a word's definition domain" into a computable, verifiable representation in signal space (a prototype set + veto boundary + three-state localization), and letting rules act directly on that representation.
+> 1. **Making "a word's definition domain" into a computable, verifiable representation in signal space** (a prototype set + veto boundary + three-state localization), and letting rules act directly on that representation;
+> 2. **Putting adjudicating authority on the perceptual side, and making "undecidable" an external protocol that carries a gap list**;
+> 3. **Group consensus that does not converge to a single model**—laws unchanged, the domain of applicability grows.
 
-This is a genuine blank, and also **the hardest one** (it requires paired corpora, cross-regime coverage, and human participation in naming).
+The first is a genuine blank, and **the hardest** (it requires paired corpora, cross-regime coverage, and human participation in naming). The second is an institutional choice that needs no new algorithm, but it requires **holding the line against "making the LLM say less will degrade the experience".** The third is the easiest to misread as "not engineering enough", because what it delivers is **a register of disagreements**, not **a unified answer**.
+
+### 5.4 The project narrative must change its wording
+
+This section is a discipline, not a suggestion.
+
+**Do not say**: "We propose to identify objects by conditional response functions." AP-SysID has already completed the first half of that, and cleanly (four scalars, feasible-assembly projection, weights frozen at deployment, a paired benchmark). Writing that sentence invites the reviewer's first reaction—"the authors have not read the 2026 work"—and the whole argument depreciates with it.
+
+**Say instead**:
+
+> Physical parameter estimation already has several mature routes. **Within the scope of this survey, no one treats θ as a word's definition domain, and no one gives adjudicating authority to the signal layer.**
+
+The difference is not who estimates more accurately; it is **what the estimated θ is then used for**: they hand it to a planner as state, we turn it back into "under what conditions this word holds, and where it fails". The former improves control; the latter produces reference.
 
 ---
 
@@ -353,14 +391,33 @@ This is a genuine blank, and also **the hardest one** (it requires paired corpor
 
 ### Action three: run one controlled experiment (the only experiment that can prove domain binding useful)
 
+**3a primary: compare two grounding methods on an existing paired benchmark** (lowest cost; samples and ground truth already exist)
+
+The VIP-Bench shipped with AP-SysID constructs exactly the samples we most need: **visually identical, physically different** (the same T-shaped block, counterweight visible vs hidden). It was built for manipulation, but converting it into a **classification task** costs almost nothing:
+
+```
+Data     : VIP-Bench paired samples (T-Vis / T-Hid), same shape, different counterweight
+Task     : decide "are these two the same kind?" — i.e. "does one handling policy apply to both?"
+Control  : cosine grounding — kind membership decided by embedding proximity (the NS-CL approach)
+Treatment: θ-domain grounding — kind membership decided by θ's domain of applicability and boundary distance
+Metric   : the incidence of "compliant error"
+           judged same kind → the rule executes as written → but the physical response differs → wrong result
+```
+
+**Why this metric is decisive**: it does not measure accuracy, it measures whether the error is *compliant*. Cosine grounding must score high here—the two objects' embeddings nearly coincide (same appearance), so it confidently judges them the same kind, and the rule then runs all the way to the end. **The error is entirely compliant and entirely undetectable.**
+
+**Criterion**: if the treatment's compliant-error rate is significantly lower than the control's, domain binding has value; if not, the value of the whole "vocabulary engineering" effort must be reassessed. This is the only experiment in the programme that can settle the question in one blow, and it should be scheduled first, because it requires nothing to be built beforehand.
+
+**3b secondary: pure symbolic rules vs domain binding** (must be built, but a cleaner contrast)
+
 ```
 Control group: a SOAR-style pure symbolic rule system (rules written by hand, no domain binding)
 Experimental group: the same rules + domain binding (word → signal domain + boundary + veto)
 Task: rule execution under the same batch of regimes
-Metric: the incidence rate of "compliant error" (execution fully conforming to the letter of the rules but substantively wrong)
+Metric: the same incidence rate of "compliant error"
 ```
 
-**This is the only experiment in the whole programme that can prove in one blow that "domain binding is meaningful".** If the experimental group's rate of wrong-while-compliant is not significantly lower than the control group's, the value of the entire "vocabulary engineering" effort must be reassessed.
+3a tests the **grounding method** (embedding proximity vs definition domain); 3b tests the **presence of domain binding**. They ask different questions and cannot substitute for each other: 3a is cheap and can start now; 3b is expensive, but only it answers how much difference it makes for a rule engine to be wired to the signal layer.
 
 ---
 
@@ -400,6 +457,11 @@ Metric: the incidence rate of "compliant error" (execution fully conforming to t
 21. Harnad, S., *The Symbol Grounding Problem*, Physica D, 1990
 22. Yu, A. & Dayan, P., *Uncertainty, Neuromodulation and Attention*, Neuron, 2005 (the two classes of uncertainty, ACh/NE)
 23. Ernst, M.O. & Banks, M.S., *Humans integrate visual and haptic information in a statistically optimal fashion*, Nature, 2002
+
+**Pipeline-layer check (cited in 2.5)**
+24. Chen, W., Chen, Y., Cai, T., Pu, T., Liu, Y., Lin, L., *Same Look, Different Physics: Active Online Physical Identification for Precise Manipulation*, arXiv:2612.07122 [cs.RO], 2026. Proposes the concept of **physical ambiguity**; estimates friction and planar centre of mass and outputs a four-scalar physical state (`[m, μ*, c_x*, c_y*]`); feasible-assembly projection; estimator weights frozen during deployment; ships **VIP-Bench** (Visually Identical objects with different Physics, paired T-Vis / T-Hid conditions); code at https://hcplab-sysu.github.io/AP-SysID
+25. *Knowing When to Trust a Fused Answer — Federated Verdict Fusion: Combining Heterogeneous Sensors by Their Reliability, Not Their Votes*, Zenodo, DOI 10.5281/zenodo.20707586, 2026. Each sensor carries its own epistemic supervision layer; fusion does not vote but **counts grounded reliability certifications**; abstains when no sensor can vouch; demonstrates empirically that majority voting treats a unanimous-but-wrong case as correct; concludes that what distinguishes a trustworthy sensor is **reliable coverage**, not certified accuracy
+26. Mao, J., Tenenbaum, J.B., Wu, J., *Building Intelligent Agents with Neuro-Symbolic Concepts*, Communications of the ACM 69(2): 69–79, 2026 (DOI 10.1145/3715316; arXiv:2505.06191). Concepts formalised as `c = ⟨parameter, program, neural-nets⟩`, supporting composition, continual learning and zero-shot transfer; **grounding is implemented by cosine similarity over embeddings**
 
 ---
 

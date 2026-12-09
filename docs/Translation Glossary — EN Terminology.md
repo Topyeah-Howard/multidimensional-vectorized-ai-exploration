@@ -203,7 +203,7 @@
 | `第一阶段_时空训练体系_工程规格_v1.0.md` | `Phase1_Spatiotemporal_Training_Engineering_Spec_v1.0.md` |
 | `第一阶段_三目标联合训练算法设计_v1.0.md` | `Phase1_Three_Objective_Joint_Training_Algorithm_v1.0.md` |
 | `AI工程实践方法论探索.md` | `AI_Engineering_Practice_Methodology.md` |
-| `文献定位_相关工作对照与方案优化_v1.0.md` | `Literature_Positioning_Related_Work_and_Optimization_v1.0.md` |
+| `文献定位_相关工作对照与方案优化_v1.1.md` | `Literature_Positioning_Related_Work_and_Optimization_v1.1.md` |
 
 ---
 
