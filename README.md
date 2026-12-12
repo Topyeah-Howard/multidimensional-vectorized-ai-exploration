@@ -1,5 +1,7 @@
 # Explorations on the Feasible Future Paths of AI Technology
 
+A brief video introduction to the core ideas of this research: [watch here](https://www.youtube.com/watch?v=VT1vwXgPCns)
+
 This repository contains two theoretical papers and the engineering documents that follow from them, produced from a long-running human–AI collaborative reasoning process. The papers take the questioner's original propositions as their backbone and use the large model's verification, evidence, and corrections as auxiliary argumentation.
 
 - **The parent paper** — *Entropy, Anchors, and the Mathematical Constitution*, with its source dialogue records in `dialogues/`.
