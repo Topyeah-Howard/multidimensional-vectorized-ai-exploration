@@ -4,7 +4,7 @@ A brief video introduction to the core ideas of this research: [watch here](http
 
 This repository contains two theoretical papers and the engineering documents that follow from them, produced from a long-running human–AI collaborative reasoning process. The papers take the questioner's original propositions as their backbone and use the large model's verification, evidence, and corrections as auxiliary argumentation.
 
-- **The parent paper** — *Entropy, Anchors, and the Mathematical Constitution*, with its source dialogue records in `dialogues/`.
+- **The parent paper** — *Entropy, Anchors, and the Mathematical Constitution*.
 - **The sequel** — *Difference, Anchors, and Groups — Anchored Constructive Epistemology*, with the engineering programme it implies in `docs/`.
 
 ## The Parent Paper
@@ -86,15 +86,7 @@ docs/
       Comparison with existing lines of work, and the three remaining gaps.
   Translation Glossary — EN Terminology.md
       Fixed English rendering for every technical term, across all documents.
-
-dialogues/
-  关于AI技术未来可实现路径的探索对话记录.md
-      Chinese dialogue record, 100 verbatim Q&A exchanges (Questions 24–133).
-  Exploratory Dialogue Record on Feasible Future Paths for AI Technology.md
-      English dialogue record, complete verbatim translation of the same 100 exchanges.
 ```
-
-The dialogue records are the primary source material from which the parent paper was distilled. Questions 24–70, 81–106, and 107 form the original theoretical core; later rounds (108–133) contributed the open-questions discussion and the engineering-feasibility chapters. The records are preserved verbatim — no compression or abridgement.
 
 ## Reference
 
